@@ -40,5 +40,6 @@ Projet réalisé dans le cadre du TP « Utiliser GitHub pour gérer et suivre un
 
 \## Lancer le projet
 
-Exécuter le fichier `main.py` (par exemple dans Spyder).
+Ouvrir src/main.py dans spyder et lancer le code.
+
 
