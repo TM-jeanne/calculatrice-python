@@ -1,16 +1,29 @@
+# Calculatrice en ligne de commande
+# Utilise les fonctions définies dans fonctions.py
 from fonctions import addition, soustraction, multiplication, division
 
-a = float(input("Premier nombre : "))
-b = float(input("Second nombre : "))
-op = input("Opération (+, -, *, /) : ")
+print("=== Calculatrice ===")
+print("Tapez 'q' pour quitter")
 
-if op == "+":
-    print(addition(a, b))
-elif op == "-":
-    print(soustraction(a, b))
-elif op == "*":
-    print(multiplication(a, b))
-elif op == "/":
-    print(division(a, b))
-else:
-    print("Opération inconnue")
+while True:
+    # Lecture du premier nombre (ou 'q' pour quitter)
+    saisie = input("Premier nombre : ")
+    if saisie == "q":
+        print("Au revoir !")
+        break
+
+    a = float(saisie)
+    b = float(input("Second nombre : "))
+    op = input("Opération (+, -, *, /) : ")
+
+    # Choix de l'opération
+    if op == "+":
+        print("Résultat :", addition(a, b))
+    elif op == "-":
+        print("Résultat :", soustraction(a, b))
+    elif op == "*":
+        print("Résultat :", multiplication(a, b))
+    elif op == "/":
+        print("Résultat :", division(a, b))
+    else:
+        print("Opération inconnue")
